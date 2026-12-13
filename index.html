@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Gear | Tecnología y accesorios gamer</title>
+    <meta name="description" content="Auriculares, teclados, sillas y accesorios gamer. Armá tu carrito en Stellar Gear.">
+    <meta name="author" content="Stellar Gear">
+    <!-- Fuente de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Enlace al archivo CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Etiqueta semántica Header -->
+    <header>
+        <div class="container-header">
+            <h1 class="logo">Stellar Gear</h1>
+            <!-- Etiqueta semántica de Navegación -->
+            <nav>
+                <!-- Lista de navegación -->
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productions">Productos</a></li>
+                    <li><a href="#reseñas">Reseñas</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#carrito">Carrito (<span id="contador-carrito">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Etiqueta semántica Main (contenido principal) -->
+    <main>
+        <!-- Sección 1: Inicio  -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h2>Bienvenidos a tu tienda de teconlogía especializda</h2>
+                <p>Productos tecnológicos únicos y especiales de calidad en un solo lugar</p>
+                <!-- Imagen multimedia  -->
+                <img src="img/inicio.jpeg" 
+                     alt="Oferta de Productos gamers" 
+                     class="hero-img">
+            </div>
+        </section>
+
+        <!-- Sección 2: Productos -->
+        <section id="productos" class="productos">
+            <h2>Nuestros Productos</h2>
+            <p id="estado-productos">Cargando productos...</p>
+            <div id="contenedor-productos" class="productos-grid"></div>
+        </section>
+        
+        <!-- Sección 3: Carrito -->
+        <section id="carrito" class="carrito">
+            <h2> Mi carrito de compras</h2>
+
+            <div id="lista-carrito" aria-live="polite">
+                <p> Tu carrito está vacio</p>
+            </div>
+
+            <div class="carrito-resumen">
+                <h3>Total: <span id="total-carrito">0</span></h3>
+                <button type="button" id="vaciar-carrito">
+                    Vaciar Carrito
+                </button>
+            </div>
+        </section>
+
+        <!-- Sección 4: Reseñas -->
+        <section id="reseñas" class="reseñas">
+            <h2> Reseñas de Nuestros Clientes</h2>
+                <div class="totalReviews">
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <h3>Increible producto!</h3>
+                        <p>Pase horas jugando y no me molestaron en absoluto las orejas, muy contenta con la compra</p>
+                        <div class="review-user">
+                            <strong> Marcela</strong>
+                            <span>Usuario Verificado</span>
+                        </div>
+                        
+                        <small>05/10/26</small>
+
+                        <div class="review-actions">
+                            <button>
+                                <img src="img/tumb-up.png" alt="Me gusta"> 
+                            </button>
+                            <span> 1 </span>
+                            <button> 
+                                <img class="thumbs-down" src="img/tumb-up.png" alt="No me gusta"> 
+                            </button>
+                            <span> 0 </span>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <h3>Contento con mi compra</h3>
+                        <p>La silla mas comoda que use en mi vida, no me levanto mas</p>
+                        <div class="review-user">
+                            <strong> Javier</strong>
+                            <span>Usuario Verificado</span>
+                        </div>
+                        
+                        <small>12/11/26</small>
+
+                        <div class="review-actions">
+                            <button>
+                                <img src="img/tumb-up.png" alt="Me gusta"> 
+                            </button>
+                            <span> 3 </span>
+                            <button> 
+                                <img class="thumbs-down" src="img/tumb-up.png" alt="No me gusta"> 
+                            </button>
+                            <span> 0 </span>
+                        </div>
+                    </div>                    
+
+                    <div class="review-card">
+                        <div class="review-stars">★★★★</div>
+                        <h3>Me encanta el diseño y los colores pero....</h3>
+                        <p>Me compre el teclado de gatitos porque amé el diseño, pero me esta costando usarlo, las teclas son un tanto duras.. quizas se adapte con el tiempo y uso, doy mi voto por el diseño que me encantó y va con el setup de mi escritorio.</p>
+                        <div class="review-user">
+                            <strong> Geo</strong>
+                            <span>Usuario Verificado</span>
+                        </div>
+                        
+                        <small>18/11/26</small>
+
+                        <div class="review-actions">
+                            <button>
+                                <img src="img/tumb-up.png" alt="Me gusta"> 
+                            </button>
+                            <span> 3 </span>
+                            <button> 
+                                <img class="thumbs-down" src="img/tumb-up.png" alt="No me gusta"> 
+                            </button>
+                            <span> 0 </span>
+                        </div>
+                    </div>  
+
+
+
+
+
+                </div>
+        </section>
+
+        <!-- Sección 3: Nosotros -->
+        <section id="nosotros" class="nosotros">
+            <h2>Sobre Nosotros</h2>
+            <p>Somos una empresa con 5 años de experiencia en tecnología, enfocada en ofrecer productos de calidad con atención personalizada.</p>
+            <p>Conoce más sobre nuestra propuesta de valor en el siguiente video:</p>
+            <!-- Iframe multimedia -->
+            <iframe 
+                src="https://www.youtube.com/embed/pw9YC3nZ7BY" 
+                title="Video sobre nuestra empresa" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- Sección 4: Contacto -->
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+            <p>Si tenes dudas, escribínos a través del formulario:</p>
+            <!-- Formulario de Contacto con Formspree -->
+            <form action="https://formspree.io/f/mppqyynw" method="POST" id="form-contacto" novalidate>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+                <p id="estado-form" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Etiqueta semántica Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 MiTienda. Todos los derechos reservados.</p>
+            <div class="redes-sociales">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+            <p>Contacto: contacto@mitienda.com | Teléfono: +56 9 1234 5678</p>
+        </div>
+    </footer>
+
+    <div id="aviso" role="status"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
